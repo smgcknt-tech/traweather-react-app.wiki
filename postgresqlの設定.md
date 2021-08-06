@@ -14,3 +14,5 @@ https://qiita.com/miriwo/items/974a92205998cbbe2913
 https://original-game.com/what-to-do-when-default-shell-is-now-zsh-is-displayed-on-mac/
 
 https://qiita.com/ozipi/items/29d7ae0b21e476dd7b8e
+
+https://qiita.com/domodomodomo/items/12fe7555513de6b078db
