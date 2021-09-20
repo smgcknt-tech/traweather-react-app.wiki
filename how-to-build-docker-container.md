@@ -18,7 +18,7 @@ Use COMPOSE_HTTP_TIMEOUT = 300 only if an error occurs.
 * remove container  
 `$ docker rm $(docker ps -aq)`\
 * remove image  
-$ docker rmi $(docker images -q)
+`$ docker rmi $(docker images -q)`
 
 ***
 ## reference
