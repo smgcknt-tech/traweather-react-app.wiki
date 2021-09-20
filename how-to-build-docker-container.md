@@ -12,6 +12,12 @@ Use COMPOSE_HTTP_TIMEOUT = 300 only if an error occurs.
 
 ***
 ## reference
-3*2 ()
-> テキスト
->> テキスト
+
+| Left align | Right align | Center align |
+|:-----------|------------:|:------------:|
+| This       | This        | This         |
+| column     | column      | column       |
+| will       | will        | will         |
+| be         | be          | be           |
+| left       | right       | center       |
+| aligned    | aligned     | aligned      |
