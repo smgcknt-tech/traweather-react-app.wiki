@@ -1,1 +1,3 @@
-Welcome to the traweather-react-app wiki!
+how to write markdown
+
+https://qiita.com/kamorits/items/6f342da395ad57468ae3
