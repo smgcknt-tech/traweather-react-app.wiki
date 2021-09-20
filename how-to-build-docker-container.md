@@ -1,0 +1,8 @@
+//development
+COMPOSE_HTTP_TIMEOUT=300 docker-compose up  --build (-d)
+
+//production
+docker build -t smgcknt0801/traweather-frontend .
+docker run -it -p 3000:3000 smgcknt0801/traweather-frontend
+docker build -t smgcknt0801/traweather-backend .
+docker run -it -p 5000:5000 smgcknt0801/traweather-backend
