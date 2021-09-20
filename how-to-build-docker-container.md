@@ -1,5 +1,6 @@
 ## development
 COMPOSE_HTTP_TIMEOUT=300 docker-compose up  --build (-d)  
+***
 
 ## production
 docker build -t smgcknt0801/traweather-frontend .  
