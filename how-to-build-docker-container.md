@@ -8,7 +8,7 @@ Use COMPOSE_HTTP_TIMEOUT = 300 only if an error occurs.
 * build react container
 `docker build -t smgcknt0801/traweather-frontend .`  
 `docker run -it -p 3000:3000 smgcknt0801/traweather-frontend`  
-* build express container
+* build express container  
 `docker build -t smgcknt0801/traweather-backend .`  
 `docker run -it -p 5000:5000 smgcknt0801/traweather-backend`  
 
