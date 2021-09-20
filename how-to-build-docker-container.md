@@ -13,6 +13,7 @@ Use COMPOSE_HTTP_TIMEOUT = 300 only if an error occurs.
 ***
 ## command
 
+* stop container
 `docker stop $(docker ps -q) `
 
 
