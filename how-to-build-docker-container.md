@@ -12,6 +12,6 @@ Use COMPOSE_HTTP_TIMEOUT = 300 only if an error occurs.
 
 ***
 ## reference
-3*2
+3*2 ()
 > テキスト
 >> テキスト
