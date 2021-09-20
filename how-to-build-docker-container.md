@@ -1,6 +1,7 @@
-![environment_image](https://drive.google.com/file/d/1LJardVOscGbuQ2I9ks2K8Lad16R9SkCK/view?usp=sharing "environment")
+##Overall picture  
+![env_img](https://user-images.githubusercontent.com/54715182/134021954-7b511601-65ca-4d20-9673-7a770f249485.png)
 
-## development
+## development  
 1. docker-compose up --build  
 Use COMPOSE_HTTP_TIMEOUT = 300 only if an error occurs.
 
