@@ -1,5 +1,5 @@
 ## development
-**docker-compose up --build**   (-d) 
+docker-compose up --build  
 Use COMPOSE_HTTP_TIMEOUT = 300 only if an error occurs.
 
 ***
