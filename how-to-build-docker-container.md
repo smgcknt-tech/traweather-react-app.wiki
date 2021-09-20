@@ -14,13 +14,22 @@ Use COMPOSE_HTTP_TIMEOUT = 300 only if an error occurs.
 
 ***
 ## command
-
 * stop container  
 `$ docker stop $(docker ps -q)`
 * remove container  
 `$ docker rm $(docker ps -aq)`
 * remove image  
 `$ docker rmi $(docker images -q)`
+* remove container and image  
+`$ docker system prune`
+* list 
+`$ docker container ls`  
+* get logs
+`$ docker container logs`  
+* execute command in container
+`$ docker container exec {container_name} {command}`  
+
+
 
 ***
 ## reference
