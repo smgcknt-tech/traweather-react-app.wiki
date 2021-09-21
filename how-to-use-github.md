@@ -1,5 +1,4 @@
 ##  command
-***
 * create git reposutory  (only first time)  
 `$ git init`  
 * register git hub url (only first time)  
