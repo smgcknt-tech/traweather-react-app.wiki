@@ -9,6 +9,6 @@
 * add changed code  
 `$ git add.`
 * commit change  
-`$ git commit -m "<message>".`  
+`$ git commit -m "<message>"`  
 * add changed code   
 `$ git push origin <branch_name>`  
