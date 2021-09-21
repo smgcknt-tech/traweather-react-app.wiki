@@ -13,7 +13,7 @@
 `$ git push origin <branch_name>`  
 * merge change from remote repository on main branch in git hub  
 `$ git pull origin <branch_name>`  
-* check change in file  
+* check status 
 `$ git pull origin <branch_name>`  
-* check changed point in file  
+* check diff 
 `$ git pull origin <branch_name>`   
