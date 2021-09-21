@@ -9,7 +9,7 @@
 `$ git add.`
 * commit change  
 `$ git commit -m "<message>"`  
-* add changed code on main branch in git hub
-`$ git push origin <branch_name>` 
-* merge change from remote repository on main branch in git hub
+* add changed code on main branch in git hub  
+`$ git push origin <branch_name>`  
+* merge change from remote repository on main branch in git hub  
 `$ git pull origin <branch_name>`   
