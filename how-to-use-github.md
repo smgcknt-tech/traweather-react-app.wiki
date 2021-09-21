@@ -1,8 +1,8 @@
 ##  command
 ***
-* create git reposutory  
+* create git reposutory  (only first time)  
 `$ git init`  
-* register git hub url (only firt time)  
+* register git hub url (only first time)  
 `$ git remote add origin <url>`  
 * create and switch branch  
 `$ git switch -c <branch_name>`  
