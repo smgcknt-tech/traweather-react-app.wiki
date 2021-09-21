@@ -1,5 +1,5 @@
 ## Overall picture  
-![env_img](https://user-images.githubusercontent.com/54715182/134021954-7b511601-65ca-4d20-9673-7a770f249485.png)
+![Screen Shot 2021-09-21 at 11 14 26](https://user-images.githubusercontent.com/54715182/134101705-65f5896f-2a3e-4b8c-b464-09dc6898929c.png)  
 
 ## development  
 * build all containers   
