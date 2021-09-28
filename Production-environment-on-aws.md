@@ -1,6 +1,7 @@
-
-
-
+## version
+# node v14.17.6 
+# psql (PostgreSQL) 12.8 (Ubuntu 12.8-0ubuntu0.20.04.1)
+# nginx version: nginx/1.18.0 (Ubuntu)
 
 ***
 ## pm2
@@ -9,7 +10,7 @@ pm2 restart server when rebooted
 `$ pm2 restart 0 --update-env`   
 * check status  
 `$ pm2 status`
-* check logs 
+* check logs   
 `$ pm2 logs`
  
 ***
