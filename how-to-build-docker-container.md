@@ -33,6 +33,8 @@
 `$ docker container logs`  
 * execute command in container  
 `$ docker container exec {container_name} {command}`  
+* access container  
+`$ docker exec -it {container_name} /bin/bash`  
 
 
 
