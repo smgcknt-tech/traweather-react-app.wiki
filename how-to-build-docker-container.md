@@ -17,6 +17,7 @@
 `$ docker build -t smgcknt0801/traweather-backend .`  
 `$ docker run -it -p 5000:5000 smgcknt0801/traweather-backend`  
 
+
 ***
 ## command
 * stop container  
