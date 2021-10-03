@@ -17,6 +17,11 @@
 `$ docker build -t smgcknt0801/traweather-backend .`  
 `$ docker run -it -p 5000:5000 smgcknt0801/traweather-backend`  
 
+***
+
+## local
+* add this to package.json  
+`"proxy": "http://localhost:5000"`  
 
 ***
 ## command
