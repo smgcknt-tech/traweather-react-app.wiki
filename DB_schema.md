@@ -9,5 +9,5 @@
 ***
 ## reference
 * [SchemaSpyでER図を自動生成してみる[チュートリアル]](https://blog.junpeko.com/schemaspy-tutorial) 
-* [SchemaSpy](file:///Users/smgc-knt/Desktop/projects/schemaspy/output/relationships.html) 
+* schemaspy  file:///Users/smgc-knt/Desktop/projects/schemaspy/output/relationships.html  
 
