@@ -20,7 +20,9 @@
 ***
 
 ## local
-* add this to package.json  
+* usethis command to start backend server 
+`npm run local`  
+* add this to package.json in frontend 
 `"proxy": "http://localhost:5000"`  
 
 ***
