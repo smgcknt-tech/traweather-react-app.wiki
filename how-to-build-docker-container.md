@@ -7,6 +7,8 @@
 #Use COMPOSE_HTTP_TIMEOUT=300 only if an error occurs.  
 `docker-compose down`
 
+if you install new package, you need to rebuild image  
+
 ***
 
 ## production
