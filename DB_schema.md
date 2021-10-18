@@ -3,7 +3,7 @@
 
 ***
 ## how to use schemaSpy 
-`$ java -jar schemaspy-6.1.0.jar -configFile schemaspy.properties -vizj`  
+`$ java -jar schemaspy-6.1.0.jar -configFile schemaspy.properties -vizjs`  
 `$ open output/index.html`  
 
 ***
