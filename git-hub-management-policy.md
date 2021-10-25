@@ -2,10 +2,10 @@
 |branch|role|
 |--------|------|
 |main |same code as deployed app|
-|hot fix|emergency bug fixes found in deployed app (deletable)|
-|release |final check before deploy. use and update Ver# for branch|
+|Hotfix|emergency bug fixes found in deployed app (deletable)|
+|Release |final check or test before deploy. use Ver# for branch name|
 |develop |working branch to change code |
-|feature |branches separated by issue  (deletable) |
+|Feature |branches separated by issue  (deletable) |
 
 
 # principle  
