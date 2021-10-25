@@ -5,9 +5,7 @@
 * build all containers   
 `COMPOSE_HTTP_TIMEOUT=300 docker-compose up --build`    
 #Use COMPOSE_HTTP_TIMEOUT=300 only if an error occurs.  
-`docker-compose down`
-
-if you install new package, you need to rebuild image  
+`docker-compose down` 
 
 ***
 
@@ -21,11 +19,15 @@ if you install new package, you need to rebuild image
 
 ***
 
-## local
-* usethis command to start backend server 
+## local (not using docker)
+* use this command to start backend server 
 `npm run local`  
 * add this to package.json in frontend 
 `"proxy": "http://localhost:5000"`  
+
+***
+## caution  
+* if you install new package, you need to rebuild image  
 
 ***
 ## command
@@ -37,6 +39,8 @@ if you install new package, you need to rebuild image
 `$ docker rmi $(docker images -q)`  
 * remove container and image  
 `$ docker system prune`  
+* remove volume  
+`$ docker volume prune`  
 * list   
 `$ docker container ls`  
 * get logs  
