@@ -2,10 +2,10 @@
 |branch|role|
 |--------|------|
 |main |same code as deployed app|
-|hot fix|emergency bug fixes found in deployed app||
+|hot fix|emergency bug fixes found in deployed app (deletable)|
 |release |final confirmation before deploy|
 |develop |you can develop here |
-|feature |branches separated by issue |
+|feature |branches separated by issue  (deletable) |
 
 
 # principle  
