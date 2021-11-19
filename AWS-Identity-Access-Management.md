@@ -9,6 +9,25 @@
 |Roles |Collection of policies (READ,WRITE...etc) |
 |Policies |Low level permission to resources (Allow or Deny) |
 
+|Policy|     |
+|------|-------|
+|Identity Base|Resource Base|
+
+|-|Resource|Identity|
+|-|-|-|
+|IAMUSER|*|*|
+|IAMGROUP|*|*|
+|IAMROLE|*|*|
+|IAMPOLICY|*||
+
+|-|ENTITY|PRINCIPLE|
+|-|-|-|
+|IAMUSER|*|*|
+|FEDERATION USER|*|*|
+|IAMROLE|*|*|
+|IAMPOLICY||*|
+* USERGROUP is not included in principle
+
 ### What policy looks like in Json format  
 >{ 
  
@@ -18,10 +37,22 @@
 >>>"Action":[   
 >>>>"permission"  
 >>>>"permission"  
->>]  
->>>>"Resource": "arn:aws:xxxxxxxxxxxxxxxxxx"
+
+>>>]   
+>>>"Resource": "arn:aws:xxxxxxxxxxxxxxxxxx"
+
 >>]  
 
->}  
+>} 
+
+# Example of attaching IAM ROLE
+![Screen Shot 2021-11-19 at 16 58 25](https://user-images.githubusercontent.com/54715182/142586601-f649e6bc-06c6-472f-abfb-0da6b6c33d9b.png)
+
+# Best Practice
+* Use Least Privilege Model
+  * give users minimum permissions to perform their tasks.
+* Use IAM role instead of IAM user
+
+
 
 
