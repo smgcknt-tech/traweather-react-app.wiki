@@ -26,7 +26,7 @@
 |FEDERATION USER|*|*|
 |IAMROLE|*|*|
 |IAMPOLICY||*|
-* USERGROUP is not included in principle
+* USERGROUP is not included in principal
 
 ### What policy looks like in Json format  
 >{ 
