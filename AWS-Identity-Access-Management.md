@@ -1,6 +1,9 @@
 # What IAM refers to
 * Permission system that regulates access to AWS resources.  
 
+![](https://docs.aws.amazon.com/ja_jp/IAM/latest/UserGuide/images/intro-diagram%20_policies_800.png)
+
+
 # Concepts
 |Term|Meaning|
 |------|-------|
@@ -28,7 +31,7 @@
 |-|ENTITY|PRINCIPLE|
 |-|-|-|
 |IAMUSER|*|*|
-|FEDERATION USER|*|*|
+|FEDERATED USER|*|*| (ex Google , Face Book)
 |IAMROLE|*|*|
 |IAMPOLICY||*|
 * USERGROUP is not included in principal
