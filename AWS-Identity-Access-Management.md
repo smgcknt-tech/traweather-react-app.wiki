@@ -22,6 +22,7 @@
 |Identity Base|AWS management policy|
 ||Customer management policy|
 |Inline Policy|(not recommended)|
+* The Permission will be valid if granted by Resource-base or Identity-based.
 
 |-|Resource|Identity|
 |-|-|-|
