@@ -85,7 +85,7 @@
 * Don't use root user.
 * Use Least Privilege Model.
   * give users minimum permissions to perform their tasks.
-* Use IAM role instead of IAM user.
+* Use IAM role instead of IAM user to prevent access key from being leaked.
 
 
 
