@@ -31,10 +31,11 @@
 |-|ENTITY|PRINCIPLE|
 |-|-|-|
 |IAMUSER|*|*|
-|FEDERATED USER|*|*| (ex Google , Face Book)
+|FEDERATED USER|*|*|
 |IAMROLE|*|*|
 |IAMPOLICY||*|
 * USERGROUP is not included in principal
+* Federated User refers to Google , FaceBook and so on.
 
 ### What policy looks like in Json format  
 >{ 
