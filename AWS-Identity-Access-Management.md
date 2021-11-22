@@ -45,6 +45,23 @@
 
 >} 
 
+* Policy Element
+  * Version
+  * Id
+  * Statement
+  * Sid
+  * Effect
+  * Principle
+  * NotPrincipal
+  * Action
+  * NotAction
+  * Resource
+  * NotResource
+
+
+
+
+
 # Example of attaching IAM ROLE
 ![Screen Shot 2021-11-19 at 16 58 25](https://user-images.githubusercontent.com/54715182/142586601-f649e6bc-06c6-472f-abfb-0da6b6c33d9b.png)
 
