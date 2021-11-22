@@ -19,10 +19,14 @@
 
 |Policy|     |
 |------|-------|
-|Identity Base|AWS management policy|
+|Identity-base|AWS management policy|
 ||Customer management policy|
 |Inline Policy|(not recommended)|
-*  The Permission will be valid as long as granted by either Resource-base or Identity-based.
+
+## Evaluation Logic
+![](https://docs.aws.amazon.com/IAM/latest/UserGuide/images/PolicyEvaluationHorizontal111621.png)
+
+
 |-|Resource|Identity|
 |-|-|-|
 |IAMUSER|*|*|
@@ -38,6 +42,7 @@
 |IAMPOLICY||*|
 * USERGROUP is not included in principal
 * Federated User refers to Google , FaceBook and so on.
+
 
 ### What policy looks like in Json format  
 >{ 
