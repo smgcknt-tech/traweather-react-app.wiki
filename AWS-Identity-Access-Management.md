@@ -9,6 +9,11 @@
 |Roles |Collection of policies (READ,WRITE...etc). No access-key granted.|
 |Policies |Low level permission to resources (Allow or Deny) |
 
+|IAM ROLE|     |
+|------|-------|
+|TRUST|Who can assume this role|
+|Permissions|What you can do after assuming a role|
+
 |Policy|     |
 |------|-------|
 |Identity Base|Resource Base|
