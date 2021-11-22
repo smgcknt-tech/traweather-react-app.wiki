@@ -19,7 +19,9 @@
 
 |Policy|     |
 |------|-------|
-|Identity Base|Resource Base|
+|Identity Base|AWS management policy|
+||Customer management policy|
+|Inline Policy|(not recommended)|
 
 |-|Resource|Identity|
 |-|-|-|
