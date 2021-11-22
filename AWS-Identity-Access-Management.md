@@ -17,6 +17,10 @@
 |TRUST|Who can assume this role|
 |Permissions|What you can do after assuming a role|
 
+
+# Referance
+https://devlog.arksystems.co.jp/2020/03/12/9338/
+
 |Policy|     |
 |------|-------|
 |Identity-base|AWS management policy|
