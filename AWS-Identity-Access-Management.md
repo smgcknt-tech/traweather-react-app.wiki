@@ -6,7 +6,7 @@
 |------|-------|
 |Users |Specific Indivisuals, can recieve personal logins |
 |Groups|Collection of users |
-|Roles |Collection of policies (READ,WRITE...etc) |
+|Roles |Collection of policies (READ,WRITE...etc). No access-key granted.|
 |Policies |Low level permission to resources (Allow or Deny) |
 
 |Policy|     |
