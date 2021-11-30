@@ -1,7 +1,9 @@
-## Concept
+# Concept
+## MVC model 
 
-## Confronted Issues
 
-## Skill I used.
+# Confronted Issues
 
-## Technology
+# Skill I used.
+
+# Technology
