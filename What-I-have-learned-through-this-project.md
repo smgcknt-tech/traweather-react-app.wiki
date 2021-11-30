@@ -6,4 +6,6 @@
 
 # Skill I used.
 
+# What I should have done
+
 # Technology
