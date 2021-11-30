@@ -1,6 +1,6 @@
 ## Goal
 * To split a large application into sections that all have their own purpose.
-* To make creating and complex application much easier.
+* To make creating　complex application much easier.
 
 ## Role of each section
 |name|role|
