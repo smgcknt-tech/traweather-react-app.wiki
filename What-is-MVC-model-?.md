@@ -7,7 +7,7 @@
 |--------|------|
 |Controller |responsible for handling all requests from client, and act as intermediate section. Should not contain very much code and interact with DB directly . It asks the model for info based on the request and focus on response based on what the model returns.|
 |Model|Responsible for handling all of the data logic of the request. eg. creating, updating, deleting.|
-|View| Hundles data presentation which is typically template file that dynamically renders HTML. View doesn't worry about the final presentation of the data and never interact with model directly  |
+|View| Handles data presentation which is typically template file that dynamically renders HTML. View doesn't worry about the final presentation of the data and never interact with model directly  |
 
 ## My impression through development
 By using MVC model, presentation of data and logic of data are completely separated and it brings the folloing benefits
