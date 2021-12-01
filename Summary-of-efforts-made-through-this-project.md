@@ -14,17 +14,18 @@
   * Official document (Wide and accurate but complex)
   * Check Q&A site eg. stack overflow (not accurate but gives me instant solution)
 * Use problem-solving skill
-  1. First, grasp the current situation　(as is), secondly, anticipate what it should be (to be). Then, measure the difference between them.
+  1. First, grasp the current situation　(as is), secondly, anticipate what it should be (to be). Then, measure the difference between them (what).
   2. Guess the factor that caused the difference (why) and enforce approaches to fix it (how)
   3. Evaluate those approaches based on measurable indicators which is typically called KPI and KGI
     
 * Seek advice from expert
+　　　 * Last resort.(At least, I need to grasp WHAT or WHY before I ask )
 
 # What I should have done
 * I could not keep consistency in the naming of file, API and variable.　Since I thought there was a convention in react to use them　, I tried 
  to use upper or lower camelcase in React's component files and snake case in backend because I prefer it to camel. But, I ended up using a camel case and a snake case together and ended up with unreadable code.I should have created naming principle in advance.
 
-* I could not write unit test. Even tough I built a CICD pipeline by circleci, I neglected to write the test code.
+* I could not write unit test. Even tough I built a CICD pipeline by circle ci, I neglected to write the test code.
 * I created the database schema　as I develop and the table normalization was inadequate. If the number of tables increased, I would face sever problem.
 
 # Efforts made consciously
