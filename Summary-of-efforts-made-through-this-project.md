@@ -15,7 +15,7 @@
   
 * (The above is an excerpt of some of the issues I faced.)
 
-## How I tackled issues when I confronted it through my project
+## How I handled issues when I confronted it through my project
 * Search reference available on the Internet
   * Official document (Wide and accurate but complex)
   * Check Q&A site eg. stack overflow (not accurate but gives me instant solution)
