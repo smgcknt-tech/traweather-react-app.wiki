@@ -34,6 +34,7 @@
 * Tried to use common technology used in any development 
   * eg. React
     * React is so famous library that it came into my mind when ii try to create SPA (Single Page Application)
+　　　　　　　　* React is flexible and unopinionated comapared to other JS framework which was appealing to me as a beginner.
     * I didn't use Redux because I guess it is too much for portfolio, instead, I used UseReducer + UseContext and made simple global store where I can manage global state used through my application.
   * eg. Node.js
     * Javascript is expected to increase usage rate in the future
