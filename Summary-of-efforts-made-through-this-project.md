@@ -21,10 +21,10 @@
 * Seek advice from expert
 　　　 * Last resort.(At least, I need to grasp WHAT or WHY by myself before I ask )
 
-* tools I often use 
-　　　 * stackoverflow　　
-　　　　　*　　github issues
-　　　　　* google search with search operators
+* tools I often use
+  * stackoverflow　　
+  * github issues
+  * google search with search operators
 
 ### eg. How I improved security of my application
 |step|detail|
