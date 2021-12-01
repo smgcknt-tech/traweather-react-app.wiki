@@ -1,10 +1,8 @@
-# Concept
-* MVC model 
-
 # Confronted Issues
 * FRONTEND
   * State management of React
-  * UI 
+  * over-rendering of component
+  * UI
 * BACKEND
   * Security problem provoked by listing AWS access key in code.
   * data migration　way to fill gap of DB schema between production and development
@@ -18,9 +16,9 @@
   2. Guess the factor that caused the difference (why) and enforce approaches to fix it (how)
   3. Evaluate those approaches based on measurable indicators which is typically called KPI and KGI　(result)
     
-* Seek advice from expert
-　　　 * Last resort.(At least, I need to grasp WHAT or WHY by myself before I ask )
-
+* Seek advice from expert or potential user
+  * Last resort.(At least, I need to grasp WHAT or WHY by myself before I ask )
+  * When I want to get objective opinion I have to resort to this mean eg. user-test to improve UI.
 * tools I often use
   * stackoverflow　　
   * github issues
@@ -34,6 +32,14 @@
 |Why |the reason is related with security. You may push access key into code base eg. github and user private image  may be browsed or used from access of malicious actor. However, I did not want to trade my app's functionality for security.|
 |how | Through my research (I checked aws-sdk documentation and stackoverflow), I thought these were worthy of a solution <br> * Use pre-siged URL instead of object URL <br> * Use task role which allows my container to access and upload image privately with out access key in code|
 |result|While enabling upload function, I could delete access key from code and blocked public access to my project's bucket. |
+
+### Approach based on code principle
+|acronym|use case|
+|------|-------|
+|YAGNI| this represents that you should built it when it is need. For example, I introduced AWS cloudfront into my architecture, but I removed it later because my app doesn't need to deliver heavy static or video content to end user all over the nation or the world through Edge location.  |
+|KISS| this stands for that make each program do one thing well. For example, I utilized MVC model to prevent each function from having complicating and long code by separating role into 3 sections. I also wrote module function consciously so that the unit test would be easier to do later. (Although some code ended up with being complex)|
+|DRY|this means that you should remove repetitive and redundant code. For instance, I created file eg. helper or customHook and stored reusable function there to call it later|
+
 
 # What I should have done
 * I could not keep consistency in the naming of file, API and variable.　Since I thought there was a convention in react to use them　, I tried 
