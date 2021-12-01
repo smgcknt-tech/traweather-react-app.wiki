@@ -4,6 +4,9 @@
 * Linux itself is kernel. It is typically referred to as distribution
 
 # Commands
+| command | behavior|
+|----|----|
+|||
 
 # Jargon
 | Jargon |meaning|
