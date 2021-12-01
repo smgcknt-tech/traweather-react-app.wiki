@@ -16,10 +16,24 @@
 * Use problem-solving skill
   1. First, grasp the current situation　(as is), secondly, anticipate what it should be (to be). Then, measure the difference between them (what).
   2. Guess the factor that caused the difference (why) and enforce approaches to fix it (how)
-  3. Evaluate those approaches based on measurable indicators which is typically called KPI and KGI
+  3. Evaluate those approaches based on measurable indicators which is typically called KPI and KGI　(result)
     
 * Seek advice from expert
-　　　 * Last resort.(At least, I need to grasp WHAT or WHY before I ask )
+　　　 * Last resort.(At least, I need to grasp WHAT or WHY by myself before I ask )
+
+* tools I often use 
+　　　 * stackoverflow　　
+　　　　　*　　github issues
+　　　　　* google search with search operators
+
+### eg. How I improved security of my application
+|step|detail|
+|------|-------|
+|As is|Until one day, I　had managed the access key of aws_IAM_user to upload user's image on S3 bucket with env file and displayed image through object url.|
+|To be|But, I learned that the access key shouldn't be stored in code and public access to the S3 bucket should be blocked |
+|Why |the reason is related with security. You may push access key into code base eg. github and user private image  may be browsed or used from access of malicious actor. However, I did not want to trade my app's functionality for security.|
+|how | Through my research (I checked aws-sdk documentation and stackoverflow), I thought these were worthy of a solution <br> * Use pre-siged URL instead of object URL <br> * Use task role which allows my container to access and upload image privately with out access key in code|
+|result|While enabling upload function, I could delete access key from code and blocked public access to my project's bucket. |
 
 # What I should have done
 * I could not keep consistency in the naming of file, API and variable.　Since I thought there was a convention in react to use them　, I tried 
