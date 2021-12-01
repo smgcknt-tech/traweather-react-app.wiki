@@ -29,12 +29,19 @@
 * Development assuming team development
   * Tried to use git hub flow as a management policy when I use git.
   * Occasionally used pull-request and issues
-* Tried to use common technology used in any development
-  * eg. Node.js. 
+
+# Reason for choosing each stack
+* Tried to use common technology used in any development 
+  * eg. React
+    * React is so famous library that it came into my mind when ii try to create SPA (Single Page Application)
+    * I didn't use Redux because I guess it is too much for portfolio, instead, I used UseReducer + UseContext and made simple global store where I can manage global state used through my application.
+  * eg. Node.js
     * Javascript is expected to increase usage rate in the future
-　　　　　　　　* By unifying the development languages of frontend and backend, the burden of development could be reduced.
-　　　　* eg. PostgreSQL
+    * By unifying the development languages of frontend and backend, the burden of development could be reduced.
+  * eg. PostgreSQL  
     * Probably inferior to MySQL in terms of usage rate, but having excellence in functionality, it is expected to continue to be used.
     * Tried not to use ORM, but SQL statement only for practice of SQL statement.　（I know it is not efficient）
   * eg. AWS, Docker, circle ci
     * These stack are necessary components of modern architecture. I knew that some of them are over-engineered tool for personal project. But , I just wanted to use them for my interest.
+  * eg. linux (ubuntu)
+    * linux tends to be underlying technology for today's software application. Especially, ubuntu is famous among distributions.
