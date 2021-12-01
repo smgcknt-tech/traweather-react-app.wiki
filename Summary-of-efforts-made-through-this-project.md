@@ -43,7 +43,7 @@
 ### Approach based on code principle
 |acronym|what I did|
 |------|-------|
-|YAGNI| This represents that you should built it when it is need. For example, I introduced AWS cloudfront into my architecture, but I removed it later because my app doesn't need to deliver heavy static or video content to end user all over the nation or the world through Edge location. For similar reason, I didn't use some libraries like Redux, DB migration tool eg. seaqualize|
+|YAGNI| This represents that you should built it when it is need. For example, I introduced AWS cloudfront into my architecture, but I removed it later because my app doesn't need to deliver heavy static or video content to end user all over the nation or the world through Edge location. For similar reason, I didn't use some libraries like Redux because it is too much for me to utilize in the current stage of development.Instead, I used UseReducer + UseContext and made simple global store|
 |KISS| This stands for that make each program do one thing well. For example, I utilized MVC model to prevent each function from having complicating and long code by separating role into 3 sections. I also wrote module function consciously so that the unit test would be easier to do later. (Although some code ended up with being complex)|
 |DRY|This means that you should remove repetitive and redundant code. For instance, I created file eg. helper or customHook and stored reusable function there to call it later|
 
@@ -66,7 +66,6 @@
   * eg. React
     * React is so famous library that it came into my mind when ii try to create SPA (Single Page Application)
     * React is flexible and unopinionated comapared to other JS framework which was appealing to me as a beginner.
-    * I didn't use Redux because I guess it is too much for portfolio, instead, I used UseReducer + UseContext and made simple global store where I can manage state used through my application.
   * eg. Node.js
     * Javascript is expected to increase usage rate in the future
     * By unifying the development languages of frontend and backend, the burden of development could be reduced.
