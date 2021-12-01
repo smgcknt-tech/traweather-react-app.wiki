@@ -12,5 +12,5 @@
 
 # Efforts made consciously
 * Development assuming team development
-  * tried to use git hub flow when I use git
+  * Tried to use git hub flow as a management policy when I use git.
 # Technology
