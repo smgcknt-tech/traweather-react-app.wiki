@@ -1,42 +1,47 @@
-# Confronted Issues
+# Hardships
 * FRONTEND
-  * State management of React
-  * over-rendering of component
-  * UI
+  * UI design (it was hard because I didn't want my app to be clone app of something. But I referred to the design of some sites)
+  * State management of React and mitigating over-rendering of component (this project was my first time to use React, )
+  * Writing test code (I ended up with no test done)
 * BACKEND
-  * Security problem provoked by listing AWS access key in code.
-  * data migration　way to fill gap of DB schema between production and development
+  * Determining how to procure stock data (I ended up with paying for API)
+  * Monthly usage fee　of AWS 
+  * Deploying nginx reverse-proxy container on ecs (it always went down just after provision)
+  * Building a simple micro　service using docker
+  * Building CICD pipeline by circle ci 
+  * Security problem provoked by AWS IAM and risk of public access to aws s3
+  * Deciding the way of migration to fill gap of DB schema between production and development
 
-## How　I tackled those errors above
+## How　I tackled issues when I confronted it through my project
 * Search reference available on the Internet
   * Official document (Wide and accurate but complex)
   * Check Q&A site eg. stack overflow (not accurate but gives me instant solution)
 * Use problem-solving skill
   1. First, grasp the current situation　(as is), secondly, anticipate what it should be (to be). Then, measure the difference between them (what).
-  2. Guess the factor that caused the difference (why) and enforce approaches to fix it (how)
-  3. Evaluate those approaches based on measurable indicators which is typically called KPI and KGI　(result)
+  1. Guess the factor that caused the difference (why) and enforce approaches to fix it (how)
+  1. Evaluate those approaches based on measurable indicators which is typically called KPI and KGI　(result)
     
 * Seek advice from expert or potential user
   * Last resort.(At least, I need to grasp WHAT or WHY by myself before I ask )
   * When I want to get objective opinion I have to resort to this mean eg. user-test to improve UI.
 * tools I often use
-  * stackoverflow　　
+  * stack overflow　　
   * github issues
   * google search with search operators
 
 ### eg. How I improved security of my application
 |step|detail|
 |------|-------|
-|As is|Until one day, I　had managed the access key of aws_IAM_user to upload user's image on S3 bucket with env file and displayed image through object url.|
-|To be|But, I learned that the access key shouldn't be stored in code and public access to the S3 bucket should be blocked |
-|Why |the reason is related with security. You may push access key into code base eg. github and user private image  may be browsed or used from access of malicious actor. However, I did not want to trade my app's functionality for security.|
-|how | Through my research (I checked aws-sdk documentation and stackoverflow), I thought these were worthy of a solution <br> * Use pre-siged URL instead of object URL <br> * Use task role which allows my container to access and upload image privately with out access key in code|
-|result|While enabling upload function, I could delete access key from code and blocked public access to my project's bucket. |
+|AS IS|Until one day, I　had managed the access key of aws_IAM_user to upload user's image on S3 bucket with env file and displayed image through object url.|
+|TO BE|But, I learned that the access key shouldn't be stored in code and public access to the S3 bucket should be blocked |
+|WHY |the reason why it is risky is related with security. You may push access key into code base eg. github and user private image  may be browsed or used from access of malicious actor. However, I did not want to trade my app's functionality for security.|
+|HOW | Through my research (I checked aws-sdk documentation and stackoverflow), I thought these were worthy of a solution <br> * Use pre-siged URL instead of object URL <br> * Use task role which allows my container to access and upload image privately without access key embeded in code|
+|RESULT|While enabling upload function, I could delete access key from code and blocked public access to my project's bucket. I confirmed it in staging environment and pushed patched code into production environment |
 
 ### Approach based on code principle
-|acronym|use case|
+|acronym|what I did|
 |------|-------|
-|YAGNI| this represents that you should built it when it is need. For example, I introduced AWS cloudfront into my architecture, but I removed it later because my app doesn't need to deliver heavy static or video content to end user all over the nation or the world through Edge location.  |
+|YAGNI| this represents that you should built it when it is need. For example, I introduced AWS cloudfront into my architecture, but I removed it later because my app doesn't need to deliver heavy static or video content to end user all over the nation or the world through Edge location. For similar reason, I didn't use some libraries like Redux, DB migration tool eg. seaqualize|
 |KISS| this stands for that make each program do one thing well. For example, I utilized MVC model to prevent each function from having complicating and long code by separating role into 3 sections. I also wrote module function consciously so that the unit test would be easier to do later. (Although some code ended up with being complex)|
 |DRY|this means that you should remove repetitive and redundant code. For instance, I created file eg. helper or customHook and stored reusable function there to call it later|
 
