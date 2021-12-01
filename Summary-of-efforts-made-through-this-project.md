@@ -16,8 +16,8 @@
 * Use problem-solving skill
   1. First, grasp the current situation　(as is), secondly, anticipate what it should be (to be). Then, measure the difference between them.
   2. Guess the factor that caused the difference (why) and enforce approaches to fix it (how)
-  3. Evaluate those approaches based on measurable indicators.
-  * eg. 
+  3. Evaluate those approaches based on measurable indicators which is typically called KPI and KGI
+  * eg. How I 
     
 * Seek advice from expert
 
@@ -29,4 +29,12 @@
 * Development assuming team development
   * Tried to use git hub flow as a management policy when I use git.
   * Occasionally used pull-request and issues
-# Technology
+* Tried to use common technology used in any development
+  * eg. Node.js. 
+    * Javascript is expected to increase usage rate in the future
+　　　　　　　　* By unifying the development languages of frontend and backend, the burden of development could be reduced.
+　　　　* eg. PostgreSQL
+    * Probably inferior to MySQL in terms of usage rate, but having excellence in functionality, it is expected to continue to be used.
+    * Tried not to use ORM, but SQL statement only for practice of SQL statement.　（I know it is not efficient）
+  * eg. AWS, Docker, circle ci
+    * These stack are necessary components of modern architecture. I knew that some of them are over-engineered tool for personal project. But , I just wanted to use them for my interest.
