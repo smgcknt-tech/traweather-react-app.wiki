@@ -1,7 +1,6 @@
 # Concept
 * MVC model 
 
-
 # Confronted Issues
 
 # Skill I used.
@@ -13,4 +12,5 @@
 # Efforts made consciously
 * Development assuming team development
   * Tried to use git hub flow as a management policy when I use git.
+  * Occasionally used pull-request and issues
 # Technology
