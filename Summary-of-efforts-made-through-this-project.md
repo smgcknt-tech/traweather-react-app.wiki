@@ -17,7 +17,7 @@
   * Official document (Wide and accurate but complex)
   * Check Q&A site eg. stack overflow (not accurate but gives me instant solution)
 * Use problem-solving skill
-  1. First, grasp the current situation　(as is), secondly, anticipate what it should be (to be). Then, measure the difference between them (what).
+  1. First, grasp the current situation　(as is), secondly, anticipate what it should be (to be). Then, measure the gap between them (what).
   1. Guess the factor that caused the difference (why) and enforce approaches to fix it (how)
   1. Evaluate those approaches based on measurable indicators which is typically called KPI and KGI　(result)
     
