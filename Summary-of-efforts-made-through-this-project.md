@@ -66,6 +66,7 @@
   * eg. React
     * React is so famous library that it came into my mind when ii try to create SPA (Single Page Application)
     * React is flexible and unopinionated comapared to other JS framework which was appealing to me as a beginner.
+    * Leaning React helps me learn React native in the future by which I can develop smartphone app available on IOS and Android.
   * eg. Node.js
     * Javascript is expected to increase usage rate in the future
     * By unifying the development languages of frontend and backend, the burden of development could be reduced.
