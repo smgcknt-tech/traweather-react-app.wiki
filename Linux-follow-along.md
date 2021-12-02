@@ -33,8 +33,6 @@
 |Shell|Computer interface to OS. shell expose os's services to human user or programs. shell takes those commands and give them to OS to perform|
 |terminal|A program hat runs a shell|
 |bash|the most famous shell. |
-|root directory|the starting point for the file system|
-|home directory|/home contains a folder for each user|
 
 # Commands
 | command ||
