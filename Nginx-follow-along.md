@@ -1,0 +1,2 @@
+## What is Nginx?
+It is like gateway that stands between internet and backend.when user visit a web app the first place you request will go is to a web server. Its job is to look at the requested resource and determine where to find it on the server and send it back as response.It is also used as  a reverse-proxy to distribute traffic to multiple servers bringing benefits in security and performance. developer can change config in nginx.conf file.
