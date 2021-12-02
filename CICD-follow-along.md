@@ -11,6 +11,5 @@ CD ensure that the software can be released reliably and quickly whenever needed
   * Full automation, every code change is deployed all the way to production
   * No manual intervention of approvals
 
-# example technology Stack for CICD
-|CODE|BUILD|TEST|DEPLOY|PROVISION|
-|---|---|---|---|---|
+# Step
+CODE-->BUILD-->TEST-->DEPLOY-->PROVISION
