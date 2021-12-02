@@ -3,6 +3,28 @@
 * gives user faster and more functionality than GUI
 * Linux itself is kernel. It is typically referred to as distribution
 
+# File system
+| directory |role|
+|----|----|
+|/bin|Contains binaries or executables essential to the entire OS. you can run these binaries from command line |
+|/sbin|Contains system binaries that should only be executed by the root user |
+|/lib|Contains libraries shared by binaries |
+|/usr|Contains non-essential binaries that is intended for end-user|
+|/local|Contains any binaries that you compile manually to provide a safe place that won't conflict with any software installed by a system package manager|
+|/etc|Contains editable text configuration to customize behevior of the software on your system|
+|/home|Contains folder named after each user registered on the system. You need to be logged in as that user or root user to modify it|
+|/boot|Contains files needed to boot the system like the linux kernel|
+|/dev|You can interface with hardware or drivers and creates disk partition|
+|/op|You can interact with optional or add-on software|
+|/var|Contains variable files that will change as OS is being used eg. log and cache files|
+|/temp|Contains temporary files that won't be persisted between reboots|
+|/proc|Contains illusionary file system that doesn't exist on the disk but is created in memory by linux kernel to keep track of running processes|
+
+
+* All binaries get mapped together with the path environment variable
+
+
+
 # Jargon
 | Jargon |meaning|
 |----|----|
