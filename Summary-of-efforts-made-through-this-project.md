@@ -43,7 +43,7 @@ The reason is simple. I needed this app. When you prepare for stock investment r
 |HOW | Through my research (I checked aws-sdk documentation and stackoverflow), I thought these were worthy of a solution <br> * Use pre-siged URL instead of object URL <br> * Use task role which allows my container to access and upload image privately without access key embeded in code.|
 |RESULT|While enabling upload function, I could delete access key from code and blocked public access to my project's bucket. I confirmed it in staging environment and pushed patched code into production environment |
 
-### Approach based on code principle
+### eg. Approach based on coding principle
 |acronym|what I did|
 |------|-------|
 |YAGNI| This represents that you should built it when it is need. For example, I introduced AWS cloudfront into my architecture, but I removed it later because my app doesn't need to deliver heavy static or video content to end user all over the nation or the world through Edge location. For similar reason, I didn't use some libraries like Redux because it is too much for me to utilize in the current stage of development.Instead, I used UseReducer + UseContext and made simple global store|
