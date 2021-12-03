@@ -1,3 +1,6 @@
+# Why I created this app
+The reason is simple. I needed this app. When you prepare for stock investment research and planning is important but time-consuming. I investigated existing similar app before kick-off. As a result, it turned out that there are tons of good application for investment analysis but few application for traders. I guessed I could differentiate my portfolio. Moreover, I don't have to get and modify large amount of historical stock data for short-term investment unlike longterm. For the reasons above, I decided to create web-application specialized for trade-analysis.
+
 # some of hardships I faced
 * FRONTEND
   * UI design (it was hard because I didn't want my app to be clone app of something. But I referred to the design of some sites)
