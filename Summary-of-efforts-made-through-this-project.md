@@ -1,5 +1,7 @@
+# What this app is
+Traweather is trade-supporting tool specialized for short-term trade. this app is equipped with functions that I wish I could use when I prepare for trading plan. I could not implement all functions I wanted to add to this app. But, I at least made this app with love and wish that I want to free other investor from tough workloads eg. stock screening, plan making and feedback.
 # Why I created this app
-The reason is simple. I needed this app. When you prepare for stock investment research and planning is important but time-consuming. I investigated existing similar app before kick-off. As a result, it turned out that there are tons of good application for investment analysis but few application for traders. I guessed I could differentiate my portfolio. Moreover, I don't have to get and modify large amount of historical stock data for short-term investment unlike longterm. For the reasons above, I decided to create web-application specialized for trade-analysis.
+The reason is simple. I needed this app or I could not develop with affection. When you prepare for stock investment research and planning is important but time-consuming. I investigated existing similar app before kick-off. As a result, it turned out that there are tons of good application for investment analysis but few application for traders. I guessed I could differentiate my portfolio. Moreover, I don't have to get and modify large amount of historical stock data for short-term investment unlike longterm. For the reasons above, I decided to create web-application specialized for trade-analysis.
 
 # some of hardships I faced
 * FRONTEND
