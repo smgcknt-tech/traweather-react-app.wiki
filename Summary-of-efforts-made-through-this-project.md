@@ -38,7 +38,7 @@ The reason is simple. I needed this app. When you prepare for stock investment r
 |------|-------|
 |AS IS|Until one day, I had managed the access key of aws_IAM_user to upload user's image on S3 bucket with env file and displayed image through object url.|
 |TO BE|But,I learned that the access key shouldn't be stored in code and public access to the S3 bucket should be blocked |
-|WHAT|I realized that if it is left unfixed, they could lead to the leakage of personal information and unauthorized use of the server. Then I decided to make this concern issue in github.|
+|WHAT|I realized that if it is left unfixed, they could lead to the leakage of personal information and unauthorized use of the aws resources. Then I decided to make this concern issue in github.|
 |WHY |The reason why it is risky is related with human errors and malicious attack. You may push access key into code base eg. github by mistake.Besides, user's private image may be browsed or used from public access of malicious actor. However, I did not want to trade my app's functionality for security.|
 |HOW | Through my research (I checked aws-sdk documentation and stackoverflow), I thought these were worthy of a solution <br> * Use pre-siged URL instead of object URL <br> * Use task role which allows my container to access and upload image privately without access key embeded in code.|
 |RESULT|While enabling upload function, I could delete access key from code and blocked public access to my project's bucket. I confirmed it in staging environment and pushed patched code into production environment |
