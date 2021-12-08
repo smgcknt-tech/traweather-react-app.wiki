@@ -14,7 +14,7 @@ The reason is simple. I needed this app or I could not develop with affection. W
   * Unit test (I did't test. Instead, I used user-test)
   * Using equality type and boolean properly such as === vs ==.
   * Utilizing asynchronous 
-  * Object Destructuring
+  * Object-Destructuring and spread-parameter
 * BACKEND
   * API usage fee to procure stock data
   * Error-handling 
