@@ -12,7 +12,7 @@ The reason is simple. I needed this app or I could not develop with affection. W
   * Over-rendering of React components
   * Creating reusable components
   * Unit test (I did't test. Instead, I used user-test)
-  * Using equality type and boolean properly such as === vs ==.
+  * Using equality type and boolean appropriately such as " === vs == " and "empty [] is not falsy".
   * Utilizing asynchronous 
   * Object-Destructuring and spread-parameter
 * BACKEND
