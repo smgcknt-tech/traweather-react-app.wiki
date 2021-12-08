@@ -13,7 +13,8 @@ The reason is simple. I needed this app or I could not develop with affection. W
   * Creating reusable components
   * Unit test (I did't test. Instead, I used user-test)
 * BACKEND
-  * API usage fee to procure stock data 
+  * API usage fee to procure stock data
+  * Error-handling 
   * Batch processing to update stock data everyday
   * Monthly server fee for running task.
   * bulk-insert by node-postgres
@@ -62,6 +63,7 @@ The reason is simple. I needed this app or I could not develop with affection. W
 * I could not keep consistency in the naming of file, API and variable.　Since I thought there was a convention in react o use upper or lower camelcase, I tried to use them in React's component files and I used snake case in backend because I prefer it to camel. But, I ended up using a camel case and a snake case together and ended up with messy code. I should have created naming principle in advance.
 * I could not write unit test. Even tough I built a CICD pipeline, I neglected to write the test code.
 * I created the database schema　as I develop and the table normalization was inadequate. If the number of tables increased, I would face sever problem.
+* My error-handling used try-catch and then-catch inconsistently.
 
 # Efforts made consciously
 * Development assuming team development
