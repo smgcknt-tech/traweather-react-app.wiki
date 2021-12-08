@@ -12,6 +12,9 @@ The reason is simple. I needed this app or I could not develop with affection. W
   * Over-rendering of React components
   * Creating reusable components
   * Unit test (I did't test. Instead, I used user-test)
+  * Using equality type and boolean properly such as === vs ==.
+  * Utilizing asynchronous 
+  * Object Destructuring
 * BACKEND
   * API usage fee to procure stock data
   * Error-handling 
