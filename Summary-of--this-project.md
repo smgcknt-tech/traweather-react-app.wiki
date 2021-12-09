@@ -18,6 +18,8 @@ The reason is simple. I needed this app or I could not develop with affection. W
 * BACKEND
   * API usage fee to procure stock data
   * Error-handling 
+  * DB transaction control by node-postgres
+  * streaming of csv data
   * Batch processing to update stock data everyday
   * Monthly server fee for running task.
   * bulk-insert by node-postgres
