@@ -2,7 +2,7 @@
 Traweather is trade-supporting tool specialized for short-term trade. this app is equipped with functions to forecast market, create trade-plan and result-analysis.
 
 # Why I created this app
-I made this app with love and wish that I want to free other investor from tough workloads eg. stock screening, plan making and result analysis. When you prepare for stock investment, research and planning is important but painfully time-consuming. That's a problem I want to solve by this app. Before I get started with this project, I researched existing similar app and it turned out that there are tons of good application for investment analysis but few application for traders. I anticipated I could differentiate my portfolio from other similar applications by creating app specialized for traders. Moreover, I don't have to get and modify large amount of historical stock data for short-term investment as opposed of app for longterm investment. For the reasons above, I decided to create web-application specialized for trade-analysis.
+I created this app with love and wish that I want to free other investor from tough workloads eg. stock screening, plan making and result analysis. When you prepare for stock investment, research and planning is important but painfully time-consuming. That's a problem I want to solve by this app. Before I get started with this project, I researched existing similar app and it turned out that there are tons of good application for investment analysis but few application for traders. I anticipated I could differentiate my portfolio from other similar applications by creating app specialized for traders. Moreover, I don't have to get and modify large amount of historical stock data for short-term investment as opposed of app for longterm investment. For the reasons above, I decided to create web-application specialized for trade-analysis.
 
 # Some of hardships I faced
 * FRONTEND
@@ -12,16 +12,13 @@ I made this app with love and wish that I want to free other investor from tough
   * Over-rendering of React components
   * Creating reusable components
   * Unit test (I did't test. Instead, I used user-test)
-  * Using equality type and boolean appropriately such as " === vs == " and "empty [] is not falsy".
-  * Utilizing asynchronous 
-  * Object-Destructuring and spread-parameter
 * BACKEND
   * API usage fee to procure stock data
   * Error-handling 
   * DB transaction control by node-postgres
   * streaming of csv data
   * Batch processing to update stock data everyday
-  * Monthly server fee for running task.
+  * Monthly server fee for running task on fargate.
   * bulk-insert by node-postgres
   * Eliminating aws access-key from file such as .env
   * Configuration of Nginx.conf
@@ -44,13 +41,13 @@ I made this app with love and wish that I want to free other investor from tough
     
 * Seek advice from expert or potential user
   * Last resort.(At least, I need to grasp WHAT or WHY by myself before I ask )
-  * When I want to get objective opinion I have to resort to this mean eg. user-test to improve UI.
+  * When I want to get objective opinion I have to resort to this mean eg. user-test.
 
-### eg. How I improved security of my application
+### eg. How I improved security of my application by using problem-solving
 |STEP|DETAIL|
 |------|-------|
 |AS IS|Until one day, I had managed the access key of aws_IAM_user to upload user's image on S3 bucket with env file and displayed image through object url.|
-|TO BE|But,I learned that the access key shouldn't be stored in code and public access to the S3 bucket should be blocked |
+|TO BE|But, I learned that the access key shouldn't be stored in code and public access to the S3 bucket should be blocked |
 |WHAT|I realized that if it is left unfixed, they could lead to the leakage of personal information and unauthorized use of the aws resources. Then I decided to make this concern issue in Github.|
 |WHY |The reason why it is risky is related with human errors and malicious attack. You may push access key into code base eg. Github by mistake. Besides, user's private image may be browsed or used from public access of malicious actor. However, I did not want to trade my app's functionality for security.|
 |HOW | Through my research (I checked aws-sdk documentation and stackoverflow), I thought these were worthy of a solution <br> * Use pre-siged URL instead of object URL <br> * Use task role which allows my container to access and upload image privately without access key hardcoded in code.|
@@ -60,12 +57,12 @@ I made this app with love and wish that I want to free other investor from tough
 |Acronym|What I did|
 |------|-------|
 |YAGNI| This represents that you should built it when it is need. For example, I introduced AWS cloud-front into my architecture, but I removed it later because my app doesn't need to deliver heavy static or video content to end user all over the nation or the world through Edge location. For similar reason, I didn't use some libraries like Redux because it is too much for me to utilize in the current stage of development. Instead, I used React hooks such as UseReducer + UseContext and made simple state management structure|
-|KISS| This stands for that make each program do one thing well. For example, I utilized MVC model to prevent each function from having complicating and long code by separating role into 3 sections.|
+|KISS| This stands for that you should make each program do one thing well. For example, I utilized MVC model to prevent each function from having complicating and long code by separating role into 3 sections.|
 |DRY|This means that you should remove repetitive and redundant code. For instance, I created file eg. helper or customHook and stored reusable function there to call it later|
 
 
 # What I should have done
-* I could not keep consistency in the naming of file, API and variable.　Since I thought there was a convention in react o use upper or lower camelcase, I tried to use them in React's component files and I used snake case in backend because I prefer it to camel. But, I ended up using a camel case and a snake case together and ended up with messy code. I should have created naming principle in advance.
+* I could not keep consistency in the naming of file, API and variable.　Since I thought there was a convention in react to use upper or lower camelcase, I tried to use them in React's component files and I used snake case in backend because I prefer it to camel. But, I ended up using a camel case and a snake case together and ended up with messy code. I should have created naming principle in advance.
 * I could not write unit test. Even tough I built a CICD pipeline, I neglected to write the test code.
 * I created the database schema　as I develop and the table normalization was inadequate. If the number of tables increased, I would face sever problem.
 * My error-handling was by no means good because I used try-catch and then-catch inconsistently.
@@ -80,14 +77,14 @@ I made this app with love and wish that I want to free other investor from tough
 * Tried to use common technology used in any development 
   * eg. React
     * React is so famous library that it came into my mind when I try to create SPA (Single Page Application)
-    * React is flexible and un-opinionated compared to other JS framework which was appealing to me as a beginner.
+    * React is flexible which is called un-opinionated compared to other JS framework which was appealing to me as a beginner.
   * eg. Node.js
     * Node.js is the first server-side language I started learning.
     * By unifying the development languages of frontend and backend, the burden of development could be reduced.
   * eg. PostgreSQL  
     * Postgres has excellence in functionality compared to other DB, it is expected to continue to be used.
   * eg. NGINX
-    * To be honest, I was wondering whether to use apache or niginx, but I wanted to separate the client server and api server, so I decided to adopt nginx that can be used as a reverse-proxy.
+    * To be honest, I was wondering whether to use apache or nginx, but I wanted to separate the client server and api server, so I decided to adopt nginx that can be used as a reverse-proxy.
   * eg. AWS, Docker, circle ci
     * These stacks are necessary components of modern architecture. I knew that some of them are over-engineered tool for personal project. However, I just wanted to use them for my interest. As a result, I was able to experience a part of work as devOps.
   * eg. linux (ubuntu)
