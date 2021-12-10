@@ -15,19 +15,16 @@ I created this app with love and wish that I want to free other investor from to
 * BACKEND
   * API usage fee to procure stock data
   * Error-handling 
-  * DB transaction control by node-postgres
-  * streaming of csv data
+  * Bulk-insert and DB transaction control by node-postgres
+  * Streaming of csv data
   * Batch processing to update stock data everyday
-  * Monthly server fee for running task on fargate.
-  * bulk-insert by node-postgres
+  * Monthly server fee for running task on FARGATE.
   * Eliminating aws access-key from file such as .env
-  * Configuration of Nginx.conf
-  * configuring ECS task definition and container definition.
-  * Fixing public ip of FARGATE and making site SSL-enable
-  * Deploying NGINX reverse-proxy container on ECS (it always went down just after provision)
-  * Building multiple docker containers for reverse-proxy, frontend and backend.
-  * Building CI/CD pipeline by CIRCLE-CI
-  * Security enforcement by AWS IAM
+  * Configuration of nginx.conf
+  * Configuring ECS task definition and container definition.
+  * Fixing public ip adress of FARGATE by NLB
+  * Volume trick to avoid empty package.json when building container
+  * Defining workflow to build CI/CD pipeline by CIRCLE-CI
   * DB migration between development and production
 
 ## How I handled issues when I confronted it through my project
