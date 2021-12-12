@@ -1,8 +1,8 @@
 # What this app is
-Traweather is trade-supporting tool specialized for short-term trade. this app is equipped with functions to forecast market, create trade-plan and result-analysis.
+Traweather is trade-supporting tool specialized for short-term trade. this app is equipped with functions to forecast market, create trade-plan, result-analysis and leave trade diary. 
 
 # Why I created this app
-I created this app with love and wish that I want to free other investor from tough workloads eg. stock screening, plan making and result analysis. When you prepare for stock investment, research and planning is important but painfully time-consuming. That's a problem I want to solve by this app. Before I get started with this project, I researched existing similar app and it turned out that there are tons of good application for investment analysis but few application for traders. I anticipated I could differentiate my portfolio from other similar applications by creating app specialized for traders. Moreover, I don't have to get and modify large amount of historical stock data for short-term investment as opposed of app for longterm investment. For the reasons above, I decided to create web-application specialized for trade-analysis.
+I created this app with love and wish that I want to free other investors from tough workloads eg. stock screening, plan making, result analysis and storing archival data. When you prepare for stock investment, research and planning is important but painfully time-consuming. That's a problem I wanted to solve by this app. Before I get started with this project, I researched existing similar app and it turned out that there are tons of good applications for investment analysis but few application for short-term traders. I anticipated I could differentiate my portfolio from other similar applications by creating app specialized for traders. Moreover, I don't have to get and modify large amount of historical stock data for short-term investment as opposed of app for longterm investment. For the reasons above, I decided to create web-application specialized for trade-analysis.
 
 # Some of hardships I faced
 * FRONTEND
@@ -13,7 +13,7 @@ I created this app with love and wish that I want to free other investor from to
   * Creating reusable components
   * Unit test (I did't test. Instead, I used user-test)
 * BACKEND
-  * API usage fee to procure stock data
+  * API usage fee to procure stock data (I am paying for it monthly)
   * Error-handling 
   * Bulk-insert and DB transaction control by node-postgres
   * Streaming of csv data
