@@ -1,9 +1,19 @@
 # VPC
 * Virtual space which you can launch your virtual instance
 * Logically isolated portion of the AWS cloud within a region
+## Multiple VPC
+* Each vpc has a different block of IP address in which each subnet has a specific IP address 
+## CIDR
+* This acronym stands for Classless Inter Domain Routing
 
 # Subnet
 * Subnets are created within AZs which is a independent data center owned by Amazon
+## Public subnet
+* Instance on public subnet will have public ip address
+* You can use IGW directly to access Internet
+
+## Private subnet
+
 
 # Route table
 * it is used to configure vpc router so that it sends data to correct location
@@ -18,3 +28,7 @@
 # EC2
 * EC2 is a virtual server in different availability zone in a rigion
 * You can launch EC2 instance on your subnet
+
+
+
+
