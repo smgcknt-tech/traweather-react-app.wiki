@@ -5,6 +5,9 @@
 * Each vpc has a different block of IP address in which each subnet has a specific IP address 
 ## CIDR
 * This acronym stands for Classless Inter Domain Routing
+## Tenancy
+* Multi tenancy means your vpc is in non-dedicated server.
+* You can choose dedicated server, but it costs more than multi tenancy
 
 # Subnet
 * Subnets are created within AZs which is a independent data center owned by Amazon
@@ -13,6 +16,8 @@
 * You can use IGW directly to access Internet
 
 ## Private subnet
+* Instance on private subnet will not have private IP adress
+* You can't use IGW directly
 
 
 # Route table
@@ -25,9 +30,14 @@
 # Internet gateway
 * Internet gateway is used to connect to the Internet
 
-# EC2
-* EC2 is a virtual server in different availability zone in a rigion
+# EC2 instance
+* EC2 is a virtual server in different availability zone in a region
 * You can launch EC2 instance on your subnet
+
+## Security Groups
+* SG applies at the instance level to single or multiple instances to control traffic that we allow to reach or leave from the instance
+
+
 
 
 
