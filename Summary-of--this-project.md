@@ -75,7 +75,6 @@ I developed alone. Occasionally, I shared my project with my engineer friends an
 * Tried not to use ORM, but use SQL statement only for practice of SQL statement.　（I know it is not efficient）
 
 # Reason for choosing each stack
-* Tried to use common technology used in any development 
   * React
     * React is so famous library that it came into my mind when I try to create SPA (Single Page Application)
     * React is flexible which is called un-opinionated compared to other JS framework which was appealing to me as a beginner.
@@ -99,5 +98,8 @@ I developed alone. Occasionally, I shared my project with my engineer friends an
   * AWS DynamoDB
   * AWS cloud formation or terraform
   * AWS CodeCommit, CodeBuild, CodeDeploy
+* Methodology
+  * OOP
+
 
 
