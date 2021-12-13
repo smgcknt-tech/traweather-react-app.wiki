@@ -4,6 +4,9 @@ Traweather is trade-supporting tool specialized for short-term trade. this app i
 # Why I created this app
 I created this app with love and wish that I want to free other investors from tough workloads eg. stock screening, plan making, result analysis and storing archival data. When you prepare for stock investment, research and planning is important but painfully time-consuming. That's a problem I wanted to solve by this app. Before I get started with this project, I researched existing similar app and it turned out that there are tons of good applications for investment analysis but few application for short-term traders. I anticipated I could differentiate my portfolio from other similar applications by creating app specialized for traders. Moreover, I don't have to get and modify large amount of historical stock data for short-term investment as opposed of app for longterm investment. For the reasons above, I decided to create web-application specialized for trade-analysis.
 
+# team size
+I developed alone. But I asked my engineer friends for UI and security concern to improve my app.
+
 # Some of hardships I faced
 * FRONTEND
   * Authorization and authentification by Json-web-token
@@ -63,6 +66,7 @@ I created this app with love and wish that I want to free other investors from t
 * I could not write unit test. Even tough I built a CICD pipeline, I neglected to write the test code.
 * I created the database schema　as I develop and the table normalization was inadequate. If the number of tables increased, I would face sever problem.
 * My error-handling was by no means good because I used try-catch and then-catch inconsistently.
+* In my architecture, Two load balancers are placed.NLB and NGINX-proxy. I used NLB to attach elastic IP address to it. 
 
 # Efforts made consciously
 * Development assuming team development
