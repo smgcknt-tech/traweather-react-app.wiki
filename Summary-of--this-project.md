@@ -66,7 +66,7 @@ I developed alone. Occasionally, I shared my project with my engineer friends an
 * I could not write unit test. Even tough I built a CICD pipeline, I neglected to write the test code.
 * I created the database schema　as I develop and the table normalization was inadequate. If the number of tables increased, I would face sever problem.
 * My error-handling was by no means good because I used try-catch and then-catch inconsistently.
-* In my architecture, Two load balancers are placed.NLB and NGINX-proxy. I used NLB to attach elastic IP address to it. I needed the fixed IP address to register it in Route53.
+* In my architecture, Two load balancers are placed in front of public subnet. NLB and NGINX-proxy. I used NLB to attach elastic IP address to it. I needed the fixed IP address to register it in Route53.
 
 # Efforts made consciously
 * Development assuming team development
