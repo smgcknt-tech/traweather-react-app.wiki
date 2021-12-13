@@ -4,8 +4,8 @@ Traweather is trade-supporting tool specialized for short-term trade. this app i
 # Why I created this app
 I created this app with love and wish that I want to free other investors from tough workloads eg. stock screening, plan making, result analysis and storing archival data. When you prepare for stock investment, research and planning is important but painfully time-consuming. That's a problem I wanted to solve by this app. Before I get started with this project, I researched existing similar app and it turned out that there are tons of good applications for investment analysis but few application for short-term traders. I anticipated I could differentiate my portfolio from other similar applications by creating app specialized for traders. Moreover, I don't have to get and modify large amount of historical stock data for short-term investment as opposed of app for longterm investment. For the reasons above, I decided to create web-application specialized for trade-analysis.
 
-# team size
-I developed alone. But I asked my engineer friends for UI and security concern to improve my app.
+# Team size
+I developed alone. Occasionally, I shared my project with my engineer friends and asked them for UI and security concern to improve my app.
 
 # Some of hardships I faced
 * FRONTEND
@@ -90,3 +90,12 @@ I developed alone. But I asked my engineer friends for UI and security concern t
     * These stacks are necessary components of modern architecture. I knew that some of them are over-engineered tool for personal project. However, I just wanted to use them for my interest. As a result, I was able to experience a part of work as devOps.
   * eg. linux (ubuntu)
     * linux tends to be underlying technology for today's software application. Especially, ubuntu is famous among distributions.
+
+# Technology I want to use for next project
+* Frontend
+  * Vue.js
+* Backend
+  * AWS cloud formation or teraform
+  * AWS CodeCommit, CodeBuild, CodeDeploy
+
+
