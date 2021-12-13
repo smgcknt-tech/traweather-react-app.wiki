@@ -76,26 +76,28 @@ I developed alone. Occasionally, I shared my project with my engineer friends an
 
 # Reason for choosing each stack
 * Tried to use common technology used in any development 
-  * eg. React
+  * React
     * React is so famous library that it came into my mind when I try to create SPA (Single Page Application)
     * React is flexible which is called un-opinionated compared to other JS framework which was appealing to me as a beginner.
-  * eg. Node.js
-    * Node.js is the first server-side language I started learning.
+  * Node.js
+    * I like Node.js
+    * Node.js is widely used for realtime application such as live streaming and IoT device.
     * By unifying the development languages of frontend and backend, the burden of development could be reduced.
-  * eg. PostgreSQL  
+  * PostgreSQL  
     * Postgres has excellence in functionality compared to other DB, it is expected to continue to be used.
-  * eg. NGINX
+  * NGINX
     * To be honest, I was wondering whether to use apache or nginx, but I wanted to separate the client server and api server, so I decided to adopt nginx that can be used as a reverse-proxy.
-  * eg. AWS, Docker, circle ci
+  * AWS, Docker, circle ci
     * These stacks are necessary components of modern architecture. I knew that some of them are over-engineered tool for personal project. However, I just wanted to use them for my interest. As a result, I was able to experience a part of work as devOps.
-  * eg. linux (ubuntu)
+  * Linux (ubuntu)
     * linux tends to be underlying technology for today's software application. Especially, ubuntu is famous among distributions.
 
 # Technology I want to use for next project
 * Frontend
   * Vue.js
 * Backend
-  * AWS cloud formation or teraform
+  * AWS DynamoDB
+  * AWS cloud formation or terraform
   * AWS CodeCommit, CodeBuild, CodeDeploy
 
 
