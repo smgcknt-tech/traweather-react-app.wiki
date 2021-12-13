@@ -45,6 +45,13 @@
 * SG applies at the instance level to single or multiple instances to control traffic that we allow to reach or leave from the instance
 * You can add instances into same SG over multiple subnet.
 
+# IAM
+* IAM user is an entity that represents a person or service
+* IAM can be attached to service
+* Policy define permission
+* roles are assumed by trusted entities and can be used for delegation
+
+
 
 
 
