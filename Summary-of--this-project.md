@@ -33,7 +33,7 @@ I developed alone. Occasionally, I shared my project with my engineer friends an
 ## How I handled issues when I confronted it through my project
 * Search reference available on the Internet
   * Official documents (wide and accurate but complex)
-  * Check Q&A site eg. stack overflow (not accurate but gives me instant solution)
+  * Check Q&A site eg. stack overflow (not accurate but gives me ad hoc solution)
 * Use problem-solving skill
   1. First, grasp the current situation　(as is), secondly, anticipate what it should be (to be). Then, measure the gap between them (what).
   1. Guess the factor that caused the difference (why) and enforce approaches to fix it (how)
