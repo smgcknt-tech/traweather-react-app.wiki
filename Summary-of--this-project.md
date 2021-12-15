@@ -100,7 +100,9 @@ I developed alone. Occasionally, I shared my project with my engineer friends an
   * AWS cloud formation or terraform
   * AWS CodeCommit, CodeBuild, CodeDeploy
 * Methodology
+  * REST api
   * OOP
+
 
 
 
