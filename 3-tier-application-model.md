@@ -5,7 +5,7 @@ CSS is a distributed application framework dividing tasks between servers and cl
 |---|----|----|
 |client|service requester|desktop browser|
 |server|provider of resource or service|database server, web application server, |
-### benefits
+### Benefits
 * Load-balancing. Client offloads server's tasks
 * Easy to specify source of problem.
 * The system can be cahanged 
