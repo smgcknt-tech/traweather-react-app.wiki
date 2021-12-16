@@ -16,9 +16,9 @@ CSS is a distributed application framework dividing tasks between servers and cl
 Three-tier architecture is a well-established software application architecture That organizes applications into three logical and physical computing tiers: The presentation tier, or user interface; the application tier, where data is processed; and the data tier, where the data associated with the application is. This methodology is often used to determine server structure.
 |name|role|eg|
 |---|----|----|
-|presentation tier| The screens with which users interact. It is responsible for the structure, styling, and interactivity of apps.|HTML or CSS hosted on web server such as apatch|
+|presentation tier| The screens with which users interact. It is responsible for the structure, styling, and interactivity of apps.|HTML or CSS hosted on web server such as appatch|
 |application tier|The place that stores business logic that can add, delete or modify data in the data tier by dynamically processing data collected from presentation tier.| Program run by server-side language such as node.js. Eg login or transaction. The program is basically relevant to SQL or ORM|
 |data tier|The place where the information processed by the application is stored and managed|Data stored in DB such as MySql or PostgreSQL|
 
 ### Difference between MVC
-* MVC is Methodology for module or file structure of source code  hosted on application or web server. Wheras 3 tier model refers to data flow    from client to server
+* MVC is Methodology to manage component or file structure of source code  hosted on application or web server. Whereas 3 tier model refers to data flow    from client to server
