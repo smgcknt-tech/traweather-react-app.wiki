@@ -21,4 +21,7 @@ Three-tier architecture is a well-established software application architecture 
 |data tier|The place where the information processed by the application is stored and managed|Data stored in DB such as MySql or PostgreSQL|
 
 ### Difference between MVC
-* MVC is Methodology to manage component or file structure of source code  hosted on application or web server. Whereas 3 tier model refers to data flow    from client to server
+* MVC is Methodology to manage component or file structure of source code  hosted on application or web server. Whereas 3 tier model refers to data flow from client to server
+
+### Recent trends
+border between Presentation tier and application tier is getting ambiguous because of web frameworks such as react.js having virtual DOM. These frameworks can handle complex logic on browser.
