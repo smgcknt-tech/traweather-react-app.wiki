@@ -30,13 +30,6 @@ Cookie is going to stored in cookie file which is browser's memory space
 # Cache
 A cache is a special storage space for temporary files that makes a device, browser, or app run faster and more efficiently. 
 
-# Token
-
-* Stateless. scalable because I don't need to manage authentication status. 
-
-* use-case 
-  * After user login, application server　generates encrypted token send it to browser. the browser usually store it in local storage. When user requests something, token is basically included in Http Header's authorization.
-
 # WebStrage
   * It is used to store data in client's local machine
   * Data in the storage can be edited by Javascript
