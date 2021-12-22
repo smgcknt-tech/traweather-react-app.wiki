@@ -1,3 +1,3 @@
-how to write markdown
+HOW TO DEPLOY THIS APP AGAIN
 
-https://qiita.com/kamorits/items/6f342da395ad57468ae3
+* Update ECS Service configuration and set Number of tasks to 1.
